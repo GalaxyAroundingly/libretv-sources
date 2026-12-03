@@ -10,7 +10,7 @@
 订阅 raw 地址：
 
 ```
-https://raw.githubusercontent.com/erxuw196/libretv-sources/main/libretv-sources.json
+https://raw.githubusercontent.com/GalaxyAroundingly/libretv-sources/main/libretv-sources.json
 ```
 
 ## 工作方式
